@@ -36,7 +36,7 @@ src/main/resources/
 
 1. **Clone the repository:**
    ```bash
-git clone https://github.com/Reshusingh-25/documentauditor.git
+   git clone https://github.com/Reshusingh-25/documentauditor.git
    ```
 
 2. **Run the Spring Boot application:**
